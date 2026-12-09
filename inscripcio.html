@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="ca">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Inscripció | Fira de projectes DAW</title>
+  <script src="inscripcio.js" defer></script>
+  <style>
+    .inscripcio { max-width: 34rem; margin: auto; padding: 1.5rem; font: 1rem/1.5 system-ui, sans-serif; }
+    .inscripcio ul { display: flex; flex-wrap: wrap; gap: .75rem 1.25rem; padding: 0; list-style: none; }
+    .inscripcio a { color: #174693; }
+    .inscripcio [aria-current] { font-weight: bold; }
+    .inscripcio form { display: grid; gap: .5rem; padding: 1.25rem; background: #f0f5ff; color: #152341; border-radius: .75rem; }
+    .inscripcio input, .inscripcio button { box-sizing: border-box; font: inherit; padding: .65rem; border: 1px solid #536a91; border-radius: .4rem; }
+    .inscripcio input { width: 100%; margin-bottom: .5rem; }
+    .inscripcio button { background: #174693; color: white; cursor: pointer; justify-self: start; }
+    #confirmacio { color: #14663a; font-weight: bold; }
+  </style>
+</head>
+<body>
+  <div class="inscripcio">
+    <nav aria-label="Menú principal">
+      <ul>
+        <li><a href="index.html">Portada</a></li>
+        <li><a href="programa.html">Programa</a></li>
+        <li><a href="inscripcio.html" aria-current="page">Inscripció</a></li>
+      </ul>
+    </nav>
+    <main>
+      <h1>Inscripció a la Fira de projectes DAW</h1>
+      <p>Introdueix el teu nom i el teu correu electrònic. Tots dos camps són obligatoris.</p>
+      <form id="formulari-inscripcio">
+        <label for="nom">Nom</label>
+        <input id="nom" type="text" autocomplete="name" required>
+        <label for="correu">Correu electrònic</label>
+        <input id="correu" type="email" autocomplete="email" required>
+        <button type="submit">Inscriu-m’hi</button>
+      </form>
+      <p id="confirmacio" role="status"></p>
+    </main>
+  </div>
+</body>
+</html>
