@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="ca">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Programa · Fira de projectes DAW</title>
+  <style>
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: Arial, Helvetica, sans-serif;
+      line-height: 1.5;
+      color: #222;
+      background: #f4f6fb;
+    }
+
+    /* Menú de navegació */
+    nav {
+      background: #1f3a93;
+      padding: 0.75rem 1rem;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 1rem;
+    }
+    nav a {
+      color: #fff;
+      text-decoration: none;
+      font-weight: bold;
+      padding: 0.25rem 0.5rem;
+      border-radius: 4px;
+    }
+    nav a:hover, nav a.actiu { background: rgba(255, 255, 255, 0.2); }
+
+    main {
+      max-width: 900px;
+      margin: 0 auto;
+      padding: 1.5rem 1rem;
+    }
+    h1 { color: #1f3a93; margin-top: 0; }
+    .intro { margin-bottom: 1.5rem; }
+
+    /* Llista d'activitats */
+    .activitats {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 1rem;
+    }
+    .activitat {
+      background: #fff;
+      border-left: 5px solid #1f3a93;
+      border-radius: 6px;
+      padding: 1rem 1.25rem;
+      box-shadow: 0 1px 4px rgba(0, 0, 0, 0.1);
+    }
+    .hora {
+      display: inline-block;
+      background: #1f3a93;
+      color: #fff;
+      font-weight: bold;
+      padding: 0.1rem 0.6rem;
+      border-radius: 12px;
+      font-size: 0.9rem;
+    }
+    .activitat h2 { margin: 0.5rem 0 0.25rem; font-size: 1.2rem; }
+    .activitat p { margin: 0; }
+
+    footer {
+      text-align: center;
+      padding: 1rem;
+      color: #555;
+      font-size: 0.9rem;
+    }
+
+    /* Pantalles grans */
+    @media (min-width: 700px) {
+      .activitats { grid-template-columns: 1fr 1fr; }
+      nav { padding: 1rem 2rem; }
+    }
+  </style>
+</head>
+<body>
+
+  <nav>
+    <a href="index.html">Portada</a>
+    <a href="programa.html" class="actiu">Programa</a>
+    <a href="inscripcio.html">Inscripció</a>
+  </nav>
+
+  <main>
+    <h1>Programa de la fira</h1>
+    <p class="intro">
+      Aquest és el programa de la Fira de projectes DAW. Al llarg del dia
+      podràs veure demostracions i presentacions dels projectes de l'alumnat.
+    </p>
+
+    <section class="activitats">
+      <article class="activitat">
+        <span class="hora">10:00</span>
+        <h2>Inauguració de la fira</h2>
+        <p>Benvinguda als assistents i presentació de la jornada i dels projectes participants.</p>
+      </article>
+
+      <article class="activitat">
+        <span class="hora">11:00</span>
+        <h2>Presentació: aplicació de gestió</h2>
+        <p>Un grup d'alumnes explica com ha dissenyat i desenvolupat una aplicació de gestió d'inventari.</p>
+      </article>
+
+      <article class="activitat">
+        <span class="hora">12:30</span>
+        <h2>Demo: aplicació web interactiva</h2>
+        <p>Demostració en directe d'una web feta amb HTML, CSS i JavaScript, amb torn de preguntes.</p>
+      </article>
+
+      <article class="activitat">
+        <span class="hora">14:00</span>
+        <h2>Cloenda i lliurament de reconeixements</h2>
+        <p>Resum de la jornada, agraïments i comiat de la fira.</p>
+      </article>
+    </section>
+  </main>
+
+  <footer>
+    Fira de projectes DAW · Programa
+  </footer>
+
+</body>
+</html>
